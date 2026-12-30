@@ -1,0 +1,26 @@
+# Environment & Secrets
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+*.sqlite3
+
+# Storage
+backend/storage/
+backend/test_storage/
+evaluation/eval_storage/
+!backend/storage/.gitkeep
+.pytest_cache/
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# Evaluation outputs (keep generated reports if desired, ignore temp)
+*.tmp

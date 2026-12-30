@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-12-30T06:46:05.722745+00:00",
+  "keyword_detection": {
+    "total_cases": 20,
+    "true_positives": 10,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "true_negatives": 10,
+    "precision": 1.0,
+    "recall": 1.0,
+    "false_positive_rate": 0.0
+  },
+  "calendar_extraction": {
+    "total_cases": 24,
+    "providers": [
+      "gemini:gemini-3.5-flash-lite",
+      "groq:openai/gpt-oss-20b"
+    ],
+    "fallback_reasons": [],
+    "tp": 12,
+    "fp": 2,
+    "fn": 0,
+    "tn": 10,
+    "precision": 0.8571,
+    "recall": 1.0,
+    "f1_score": 0.9231,
+    "date_hour_exact_matches": 12,
+    "date_hour_checked": 12,
+    "date_hour_accuracy": 1.0,
+    "avg_summary_grounding": 0.4217
+  },
+  "end_to_end": {
+    "latencies_ms": {
+      "email_login_ms": 182.87,
+      "upload_analyze_ms": 1818.7,
+      "pdf_generation_ms": 208.25,
+      "calendar_confirm_ms": 43.5,
+      "qa_response_ms": 1306.52,
+      "delete_cleanup_ms": 46.21
+    },
+    "checks": {
+      "unauth_blocked": true,
+      "invalid_jwt_blocked": true,
+      "consent_enforced": true,
+      "quota_enforced": true,
+      "cross_user_isolated": true,
+      "pdf_generated": true,
+      "calendar_confirmed": true,
+      "qa_answered": true,
+      "permanent_file_deletion": true
+    },
+    "upload_providers": {
+      "stt": "browser-speech-fallback",
+      "llm": "gemini:gemini-3.5-flash-lite"
+    },
+    "qa_provider": "gemini:gemini-3.5-flash-lite",
+    "qa_fallback_reason": ""
+  }
+}
