@@ -12,6 +12,31 @@ A full-stack portfolio project featuring:
 
 ---
 
+## Screenshots
+
+### Studio Overview (Dark Mode)
+![EchoNote Studio Overview - Dark Mode](docs/screenshots/overview-dark.jpg)
+
+### Studio Overview (Light Mode)
+![EchoNote Studio Overview - Light Mode](docs/screenshots/overview-light.jpg)
+
+### AI Command Assistant
+![EchoNote AI Command Assistant](docs/screenshots/assistant-chat.jpg)
+
+---
+
+## Live Evaluation Highlights
+See [evaluation/EVALUATION_REPORT.md](evaluation/EVALUATION_REPORT.md) for the full report and raw data ([evaluation/metrics.json](evaluation/metrics.json)).
+
+| Metric | Result |
+|---|---|
+| Calendar Detection F1 (24 transcripts incl. hard negatives) | **92.31%** (`gemini-3.5-flash-lite` + `openai/gpt-oss-20b` failover) |
+| Date & Hour Exact-Match Accuracy | **100.00% (12/12)** |
+| PDF Summary Generation Latency | **208.25 ms** |
+| Security, Quota (`429`), Consent (`400`) & Isolation (`404`) Checks | **9 / 9 PASS** |
+
+---
+
 ## Developer Checklist (Important Reminders)
 1. **Never expose API keys in React** — all keys live strictly in `backend/.env`.
 2. **Free-tier quotas** — per-user daily limits (`MAX_RECORDINGS_PER_USER_PER_DAY`, `MAX_AUDIO_SECONDS_PER_USER_PER_DAY`) are enforced in FastAPI to protect shared free API keys.
